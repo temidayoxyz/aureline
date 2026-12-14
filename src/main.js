@@ -26,7 +26,7 @@ function initApp() {
 
     <main>
       <section class="hero" id="hero">
-        <img class="hero-bg" src="/aureline/images/hero.jpg" alt="" fetchpriority="high" decoding="async" />
+        <img class="hero-bg" src="/aureline/images/hero.jpg" alt="" fetchpriority="high" decoding="async" width="1880" height="1253" />
         <div class="hero-scrim" aria-hidden="true"></div>
         <svg class="botanical-line left" viewBox="0 0 120 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M60 0 C60 80, 20 120, 60 200 C100 120, 60 80, 60 0Z" stroke="#9C6B4A" stroke-width="0.8"/>
@@ -44,7 +44,7 @@ function initApp() {
           <path d="M50 120 C35 110, 15 130, 35 145" stroke="#9C6B4A" stroke-width="0.5"/>
           <path d="M50 150 C65 140, 85 160, 65 175" stroke="#9C6B4A" stroke-width="0.5"/>
         </svg>
-        <p class="hero-overline reveal">Botanical Skincare from Provence</p>
+        
         <h1 class="hero-title reveal">Nothing to<br><em>hide</em></h1>
         <div class="hero-line reveal"></div>
         <p class="hero-subtitle reveal">Every ingredient named. Every bottle numbered. Skincare made the way it should be — transparent, intentional, and entirely botanical.</p>
@@ -58,12 +58,12 @@ function initApp() {
         <div class="container">
           <div class="philosophy-inner">
             <div class="philosophy-copy reveal">
-              <p class="section-label">Our Philosophy</p>
+              
               <p class="philosophy-text">We believe skincare should be honest. Not simplified — honest. Every formula begins with a single question: would we put this on our own skin?</p>
               <p class="philosophy-text">The answer determines everything that follows. No fillers. No compromises. No ingredients chosen for cost or shelf life over efficacy.</p>
             </div>
             <figure class="photo-frame philosophy-photo reveal">
-              <img src="/aureline/images/philosophy.jpg" alt="Dried yellow flowers in a laboratory beaker" loading="lazy" decoding="async" />
+              <img src="/aureline/images/philosophy.jpg" alt="Dried yellow flowers in a laboratory beaker" loading="lazy" decoding="async" width="867" height="1300" />
               <figcaption class="sr-only">Botanical specimens awaiting extraction</figcaption>
             </figure>
           </div>
@@ -87,14 +87,14 @@ function initApp() {
       <section class="ingredients" id="ingredients">
         <div class="container">
           <div class="ingredients-header reveal">
-            <p class="section-label">Ingredients</p>
+            
             <h2>Named, sourced, and explained</h2>
             <p>We list every ingredient on the bottle and explain why it is there. Transparency is not a marketing position — it is our manufacturing standard.</p>
           </div>
           <div class="ingredients-grid">
             <div class="ingredient reveal">
               <figure class="photo-frame ingredient-photo">
-                <img src="/aureline/images/ingredient-rosehip.jpg" alt="Rosehips on a thorny twig" loading="lazy" decoding="async" />
+                <img src="/aureline/images/ingredient-rosehip.jpg" alt="Rosehips on a thorny twig" loading="lazy" decoding="async" width="433" height="650" />
               </figure>
               <p class="ingredient-name">Rosehip Seed Oil</p>
               <p class="ingredient-latin">Rosa canina</p>
@@ -102,7 +102,7 @@ function initApp() {
             </div>
             <div class="ingredient reveal">
               <figure class="photo-frame ingredient-photo">
-                <img src="/aureline/images/ingredient-helichrysum.jpg" alt="Helichrysum flowers in bloom" loading="lazy" decoding="async" />
+                <img src="/aureline/images/ingredient-helichrysum.jpg" alt="Helichrysum flowers in bloom" loading="lazy" decoding="async" width="433" height="650" />
               </figure>
               <p class="ingredient-name">Helichrysum</p>
               <p class="ingredient-latin">Helichrysum italicum</p>
@@ -110,7 +110,7 @@ function initApp() {
             </div>
             <div class="ingredient reveal">
               <figure class="photo-frame ingredient-photo">
-                <img src="/aureline/images/ingredient-seabuckthorn.jpg" alt="Sea buckthorn berries on a branch" loading="lazy" decoding="async" />
+                <img src="/aureline/images/ingredient-seabuckthorn.jpg" alt="Sea buckthorn berries on a branch" loading="lazy" decoding="async" width="433" height="650" />
               </figure>
               <p class="ingredient-name">Sea Buckthorn</p>
               <p class="ingredient-latin">Hippophae rhamnoides</p>
@@ -118,7 +118,7 @@ function initApp() {
             </div>
             <div class="ingredient reveal">
               <figure class="photo-frame ingredient-photo">
-                <img src="/aureline/images/ingredient-pricklypear.jpg" alt="Prickly pear cactus with ripe fruit" loading="lazy" decoding="async" />
+                <img src="/aureline/images/ingredient-pricklypear.jpg" alt="Prickly pear cactus with ripe fruit" loading="lazy" decoding="async" width="366" height="650" />
               </figure>
               <p class="ingredient-name">Prickly Pear Seed</p>
               <p class="ingredient-latin">Opuntia ficus-indica</p>
@@ -126,7 +126,7 @@ function initApp() {
             </div>
             <div class="ingredient reveal">
               <figure class="photo-frame ingredient-photo">
-                <img src="/aureline/images/ingredient-lavender.jpg" alt="Lavender blooms in a garden" loading="lazy" decoding="async" />
+                <img src="/aureline/images/ingredient-lavender.jpg" alt="Lavender blooms in a garden" loading="lazy" decoding="async" width="433" height="650" />
               </figure>
               <p class="ingredient-name">Lavender Absolute</p>
               <p class="ingredient-latin">Lavandula angustifolia</p>
@@ -134,7 +134,7 @@ function initApp() {
             </div>
             <div class="ingredient reveal">
               <figure class="photo-frame ingredient-photo">
-                <img src="/aureline/images/ingredient-jojoba.jpg" alt="Green jojoba seed pods" loading="lazy" decoding="async" />
+                <img src="/aureline/images/ingredient-jojoba.jpg" alt="Green jojoba seed pods" loading="lazy" decoding="async" width="433" height="650" />
               </figure>
               <p class="ingredient-name">Jojoba Esters</p>
               <p class="ingredient-latin">Simmondsia chinensis</p>
@@ -147,15 +147,15 @@ function initApp() {
       <section class="collection" id="collection">
         <div class="container">
           <div class="collection-header reveal">
-            <p class="section-label">The Collection</p>
+            
             <h2>Four essentials, nothing more</h2>
             <p>A concise routine built around what the skin actually needs. Each product designed to work independently or as part of the full regimen.</p>
           </div>
           <div class="collection-grid">
             <article class="product-card reveal">
               <figure class="product-visual photo-frame">
-                <img src="/aureline/images/product-morning-oil.jpg" alt="Amber glass dropper bottle dispensing oil" loading="lazy" decoding="async" />
-                <figcaption class="product-visual-size">30 ml · Nº 001</figcaption>
+                <img src="/aureline/images/product-morning-oil.jpg" alt="Amber glass dropper bottle dispensing oil" loading="lazy" decoding="async" width="1214" height="1300" />
+                <figcaption class="product-visual-size">30 ml, Nº 001</figcaption>
               </figure>
               <h3 class="product-name">Morning Oil</h3>
               <p class="product-type">Lightweight nourishing serum</p>
@@ -163,8 +163,8 @@ function initApp() {
             </article>
             <article class="product-card reveal">
               <figure class="product-visual photo-frame">
-                <img src="/aureline/images/product-repair-balm.jpg" alt="Skincare jars with natural textures" loading="lazy" decoding="async" />
-                <figcaption class="product-visual-size">50 ml · Nº 002</figcaption>
+                <img src="/aureline/images/product-repair-balm.jpg" alt="Skincare jars with natural textures" loading="lazy" decoding="async" width="867" height="1300" />
+                <figcaption class="product-visual-size">50 ml, Nº 002</figcaption>
               </figure>
               <h3 class="product-name">Repair Balm</h3>
               <p class="product-type">Concentrated overnight treatment</p>
@@ -172,8 +172,8 @@ function initApp() {
             </article>
             <article class="product-card reveal">
               <figure class="product-visual photo-frame">
-                <img src="/aureline/images/product-cleansing-elixir.jpg" alt="Minimal skincare bottles on soft fabric" loading="lazy" decoding="async" />
-                <figcaption class="product-visual-size">100 ml · Nº 003</figcaption>
+                <img src="/aureline/images/product-cleansing-elixir.jpg" alt="Minimal skincare bottles on soft fabric" loading="lazy" decoding="async" width="867" height="1300" />
+                <figcaption class="product-visual-size">100 ml, Nº 003</figcaption>
               </figure>
               <h3 class="product-name">Cleansing Elixir</h3>
               <p class="product-type">Oil-to-milk daily cleanser</p>
@@ -186,30 +186,30 @@ function initApp() {
       <section class="process" id="process">
         <div class="container">
           <div class="process-header reveal">
-            <p class="section-label">Process</p>
+            
             <h2>From field to bottle</h2>
           </div>
           <div class="process-steps">
             <div class="process-step reveal">
-              <img class="process-photo" src="/aureline/images/process-sourcing.jpg" alt="Harvesting lavender into a woven basket" loading="lazy" decoding="async" />
+              <img class="process-photo" src="/aureline/images/process-sourcing.jpg" alt="Harvesting lavender into a woven basket" loading="lazy" decoding="async" width="813" height="650" />
               <p class="process-number">01</p>
               <h3>Sourcing</h3>
               <p>Ingredients are selected from known growers across Provence, Corsica, and the Alps. Each harvest is tested before purchase.</p>
             </div>
             <div class="process-step reveal">
-              <img class="process-photo" src="/aureline/images/process-extraction.jpg" alt="Gloved hands handling aromatic compounds in a laboratory" loading="lazy" decoding="async" />
+              <img class="process-photo" src="/aureline/images/process-extraction.jpg" alt="Gloved hands handling aromatic compounds in a laboratory" loading="lazy" decoding="async" width="940" height="627" />
               <p class="process-number">02</p>
               <h3>Extraction</h3>
               <p>Cold-pressing and steam distillation happen on-site within 72 hours of harvest to preserve maximum bioavailability.</p>
             </div>
             <div class="process-step reveal">
-              <img class="process-photo" src="/aureline/images/process-formulation.jpg" alt="Mixing skincare cream with precision in a laboratory" loading="lazy" decoding="async" />
+              <img class="process-photo" src="/aureline/images/process-formulation.jpg" alt="Mixing skincare cream with precision in a laboratory" loading="lazy" decoding="async" width="940" height="627" />
               <p class="process-number">03</p>
               <h3>Formulation</h3>
               <p>Each batch is compounded in our Aix-en-Provence laboratory. Formulations are adjusted by season and harvest quality.</p>
             </div>
             <div class="process-step reveal">
-              <img class="process-photo" src="/aureline/images/process-bottling.jpg" alt="Hands filling glass bottles" loading="lazy" decoding="async" />
+              <img class="process-photo" src="/aureline/images/process-bottling.jpg" alt="Hands filling glass bottles" loading="lazy" decoding="async" width="940" height="627" />
               <p class="process-number">04</p>
               <h3>Bottling</h3>
               <p>Hand-filled, inspected, and numbered. Every bottle carries its batch and harvest reference.</p>
@@ -219,7 +219,7 @@ function initApp() {
       </section>
 
       <section class="commitment">
-        <img class="commitment-bg" src="/aureline/images/commitment.jpg" alt="" loading="lazy" decoding="async" />
+        <img class="commitment-bg" src="/aureline/images/commitment.jpg" alt="" loading="lazy" decoding="async" width="1880" height="1253" />
         <div class="commitment-scrim" aria-hidden="true"></div>
         <div class="container">
           <div class="commitment-inner reveal">

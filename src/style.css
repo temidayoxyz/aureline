@@ -3,14 +3,14 @@
   --bg-elevated: #FFFFFF;
   --text: #2A2420;
   --text-secondary: #6B5E52;
-  --text-muted: #A39688;
-  --accent: #9C6B4A;
+  --text-muted: #796E64;
+  --accent: #946646;
   --accent-light: #B8896A;
   --border: #E8DFD5;
   --border-subtle: #F0EBE4;
   --surface: #FFFFFF;
   --serif: 'Cormorant Garamond', 'Georgia', serif;
-  --sans: 'DM Sans', 'Helvetica Neue', sans-serif;
+  --sans: 'Mulish', 'Helvetica Neue', sans-serif;
   --radius: 2px;
   --max-width: 1200px;
   --section-pad: clamp(4rem, 8vw, 8rem);
@@ -142,7 +142,6 @@ button {
   font-size: 0.82rem;
   font-weight: 400;
   letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--text-secondary);
   transition: color var(--transition);
   position: relative;
@@ -196,11 +195,10 @@ button {
   font-size: 0.78rem;
   font-weight: 500;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
   padding: 0.6rem 1.6rem;
   border: 1px solid var(--accent);
   color: var(--accent);
-  transition: all var(--transition);
+  transition: background-color var(--transition) ease, color var(--transition) ease, border-color var(--transition) ease, transform var(--transition) ease, opacity var(--transition) ease, box-shadow var(--transition) ease;
 }
 
 .nav-cta:hover {
@@ -298,7 +296,6 @@ button {
   height: 100%;
   object-fit: cover;
   filter: saturate(0.82) contrast(1.04);
-  animation: hero-drift 28s ease-in-out infinite alternate;
 }
 
 @keyframes hero-drift {
@@ -309,9 +306,7 @@ button {
 .hero-scrim {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(to bottom, rgba(42, 36, 32, 0.6), rgba(42, 36, 32, 0.42) 45%, rgba(42, 36, 32, 0.72)),
-    linear-gradient(160deg, rgba(156, 107, 74, 0.16), transparent 55%);
+  background: rgba(42,36,32,0.60);
 }
 
 .hero > *:not(.hero-bg):not(.hero-scrim):not(.botanical-line) {
@@ -321,10 +316,9 @@ button {
 
 .hero-overline {
   font-family: var(--sans);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: #D8AE8E;
   margin-bottom: 2rem;
 }
@@ -342,8 +336,7 @@ button {
 
 .hero-title em {
   font-style: italic;
-  font-weight: 300;
-}
+  font-weight: 300; font-family: var(--serif); }
 
 .hero-subtitle {
   font-family: var(--sans);
@@ -374,9 +367,8 @@ button {
   font-size: 0.78rem;
   font-weight: 500;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   padding: 0.9rem 2.4rem;
-  transition: all var(--transition);
+  transition: background-color var(--transition) ease, color var(--transition) ease, border-color var(--transition) ease, transform var(--transition) ease, opacity var(--transition) ease, box-shadow var(--transition) ease;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -474,7 +466,7 @@ button {
   position: absolute;
   inset: 8px;
   border-radius: 50% 50% 0 0 / 17% 17% 0 0;
-  background: linear-gradient(165deg, rgba(156, 107, 74, 0.16), rgba(156, 107, 74, 0.03) 50%, rgba(42, 36, 32, 0.12));
+  background: rgba(156, 107, 74, 0.16);
   pointer-events: none;
 }
 
@@ -499,10 +491,9 @@ button {
 }
 
 .section-label {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--accent);
   margin-bottom: 1.5rem;
 }
@@ -743,14 +734,12 @@ button {
   bottom: 8px;
   z-index: 1;
   padding: 0.45rem 0.75rem;
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: rgba(250, 247, 242, 0.92);
   text-align: center;
   background: rgba(42, 36, 32, 0.44);
-  backdrop-filter: blur(2px);
 }
 
 .product-name {
@@ -872,8 +861,7 @@ button {
 .commitment-scrim {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(to bottom, rgba(250, 247, 242, 0.94), rgba(42, 36, 32, 0.55) 55%, rgba(42, 36, 32, 0.66));
+  background: rgba(42,36,32,0.55);
 }
 
 .commitment .container {
@@ -900,7 +888,6 @@ button {
 .commitment-attr {
   font-size: 0.8rem;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: rgba(250, 247, 242, 0.78);
 }
 
@@ -952,7 +939,7 @@ button {
 }
 
 .newsletter-form input:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--accent);
 }
 
@@ -965,11 +952,10 @@ button {
   font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   background: var(--accent);
   color: var(--bg);
   border: 1px solid var(--accent);
-  transition: all var(--transition);
+  transition: background-color var(--transition) ease, color var(--transition) ease, border-color var(--transition) ease, transform var(--transition) ease, opacity var(--transition) ease, box-shadow var(--transition) ease;
 }
 
 .newsletter-form button:hover {
@@ -1049,8 +1035,8 @@ button {
 
 .reveal {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transform: translateY(12px);
+  transition: opacity 300ms ease, transform 300ms ease;
 }
 
 .reveal.visible {
