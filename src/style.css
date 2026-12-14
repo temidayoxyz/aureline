@@ -381,6 +381,7 @@ button {
 
 .btn-primary:hover {
   background: var(--accent-light);
+  color: var(--text);
 }
 
 .btn-outline {
@@ -961,6 +962,7 @@ button {
 .newsletter-form button:hover {
   background: var(--accent-light);
   border-color: var(--accent-light);
+  color: var(--text);
 }
 
 @media (max-width: 480px) {
